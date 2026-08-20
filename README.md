@@ -34,32 +34,8 @@ cpp-quality-automation/
 └── CMakeLists.txt          # Build config; fetches Google Test automatically
 ```
 
-## How to build and run locally
 
-Requires CMake ≥ 3.14 and a C++17 compiler. Google Test is downloaded and
-built automatically via CMake's `FetchContent` — no manual install needed.
 
-```bash
-mkdir build && cd build
-cmake ..
-cmake --build . -j4
-./run_tests
-```
-
-Or run via CTest (also used in CI):
-
-```bash
-ctest --output-on-failure
-```
-
-## Continuous Integration
-
-`.github/workflows/ci.yml` runs the full build + test suite automatically on
-every push and pull request to `main`. Push this repo to GitHub and the
-"Actions" tab will show pass/fail status for every commit — no manual test
-running required.
-
-## Extending this project
 
 Ideas to build on this as a portfolio piece:
 - Add code coverage reporting with `gcov`/`lcov` and upload it as a CI artifact
