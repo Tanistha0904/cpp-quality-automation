@@ -38,6 +38,4 @@ target_link_libraries(run_tests
     qa_lib
     GTest::gtest_main
 )
-
-include(GoogleTest)
-gtest_discover_tests(run_tests)
+add_test(NAME run_tests COMMAND run_tests)
